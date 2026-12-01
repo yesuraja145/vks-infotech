@@ -22,12 +22,14 @@ body {
 header {
     background-color: #061d3d;
     width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 999;
 }
 
 .navbar {
     max-width: 1250px;
     margin: auto;
-    padding: 18px 35px;
 
     display: flex;
     align-items: center;
@@ -60,11 +62,11 @@ header {
 }
 
 .logo-text strong {
-    font-size: 24px;
+    font-size: 30px;
 }
 
 .logo-text small {
-    font-size: 11px;
+    font-size: 14px;
     color: #c3d7f2;
 }
 
@@ -82,7 +84,7 @@ header {
 .nav-links a {
     text-decoration: none;
     color: white;
-    font-size: 15px;
+    font-size: 20px;
     transition: 0.3s;
 }
 
@@ -90,26 +92,6 @@ header {
 .nav-links a.active {
     color: #19a5ff;
 }
-
-
-/* Navbar button */
-
-.nav-button {
-    text-decoration: none;
-    color: white;
-    background-color: #078af0;
-
-    padding: 12px 20px;
-    border-radius: 30px;
-
-    font-size: 14px;
-    transition: 0.3s;
-}
-
-.nav-button:hover {
-    background-color: #006ac7;
-}
-
 
 /* ---------- HERO SECTION ---------- */
 
@@ -236,12 +218,6 @@ header {
         font-size: 13px;
     }
 
-    .nav-button {
-        padding: 10px 14px;
-        font-size: 12px;
-        white-space: nowrap;
-    }
-
     .hero h1 {
         font-size: 44px;
     }
@@ -253,7 +229,6 @@ header {
     .navbar {
         padding: 18px 20px;
         justify-content: center;
-        position: relative;
     }
 
     .logo {
@@ -275,15 +250,17 @@ header {
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        gap: 25px;
+
         position: fixed;
         top: 0;
-        left: 0;
-        width: 260px;
-        height: 100vh;
+        right: 0;
+
+        width: auto;
+        height: auto;
+
         background-color: #061d3d;
         padding: 100px 30px 30px;
-        transform: translate(-100%);
+        transform: translate(100%);
         visibility: hidden;
         transition: transform 0.3s ease, visibility 0.3s ease;
         z-index: 1000;
@@ -302,10 +279,6 @@ header {
 
     .nav-links a {
         font-size: 13px;
-    }
-
-    .nav-button {
-        display: none;
     }
 
     .hero {
@@ -375,7 +348,7 @@ header {
     margin: auto;
 
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
@@ -808,7 +781,7 @@ header {
     text-align: center;
 
     margin-top: 40px;
-    padding: 35px 20px;
+    padding: 35px 15px;
 
     background-color: #edf6ff;
     border-radius: 15px;
@@ -984,41 +957,6 @@ header {
     font-size: 13px;
 }
 
-
-/* ---------- FLOATING WHATSAPP ---------- */
-
-.floating-whatsapp {
-    position: fixed;
-    right: 25px;
-    bottom: 25px;
-
-    width: 58px;
-    height: 58px;
-
-    background-color: #20b866;
-    color: white;
-
-    border-radius: 50%;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    text-decoration: none;
-    font-size: 30px;
-
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
-
-    z-index: 1000;
-    transition: 0.3s;
-}
-
-.floating-whatsapp:hover {
-    transform: scale(1.1);
-    background-color: #16994f;
-}
-
-
 /* ---------- RESPONSIVE FOOTER ---------- */
 
 @media (max-width: 900px) {
@@ -1081,4 +1019,44 @@ header {
         cursor: pointer;
         z-index: 1001;
     }
+}
+
+/* Go to Top Button */
+#go-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    width: 58px;
+    height: 58px;
+
+    background-color: #0d6efd;
+    color: white;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    display: none;
+    z-index: 999;
+
+    transition: 0.3s;
+}
+
+#go-to-top:hover {
+    background-color: #061d3d;
+    transform: translateY(-3px);
+}
+
+/* Show button when scrolling */
+#go-to-top.show {
+    display: block;
+}
+
+.logo-image {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
 }

@@ -24,3 +24,33 @@ links.forEach(function (link) {
         menuToggle.setAttribute("aria-expanded", "false");
     });
 });
+
+// Go to Top Button
+const goToTopBtn = document.getElementById("go-to-top");
+
+// Show button when scrolling down
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        goToTopBtn.classList.add("show");
+    } else {
+        goToTopBtn.classList.remove("show");
+    }
+});
+
+// Scroll to top when clicked
+goToTopBtn.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', function () {
+
+        document.querySelectorAll('.nav-links a')
+            .forEach(item => item.classList.remove('active'));
+
+        this.classList.add('active');
+    });
+});
