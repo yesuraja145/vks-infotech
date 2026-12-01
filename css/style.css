@@ -84,7 +84,7 @@ header {
 .nav-links a {
     text-decoration: none;
     color: white;
-    font-size: 20px;
+    font-size: 15px;
     transition: 0.3s;
 }
 
@@ -1059,4 +1059,24 @@ header {
     width: 75px;
     height: 75px;
     object-fit: contain;
+}
+
+/* GOOGLE_MAPS_LINK */
+.map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #19a5ff;
+    text-decoration: none;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.map-link:hover {
+    color: blue;
+}
+
+.map-link i {
+    font-size: 20px;
 }
