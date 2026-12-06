@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VKS Infotech | IT & Smart Solutions</title>
-    <!-- SEO Meta Description -->
     <meta name="description"
         content="VKS Infotech provides IT support, software solutions, CCTV security systems and industrial and home automation solutions.">
     <link rel="stylesheet" href="css/style.css">
@@ -13,19 +12,23 @@
 
 <body>
 
-    <!-- Navbar -->
+    <!-- =========================================
+         1. HEADER & NAVBAR
+         ========================================= -->
     <header>
         <nav class="navbar">
-            <a href="#" class="logo">
+            <a href="#home" class="logo">
                 <img src="images/vks-logo.jpeg" alt="VKS Infotech Logo" class="logo-image">
                 <span class="logo-text">
                     <strong>VKS Infotech</strong>
                 </span>
             </a>
-            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-controls="nav-links"
-                aria-expanded="false">
+
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+                aria-controls="nav-links" aria-expanded="false">
                 ☰
             </button>
+
             <ul class="nav-links" id="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#services">Services</a></li>
@@ -34,38 +37,34 @@
             </ul>
         </nav>
     </header>
+
     <main>
-        <!-- Hero Section -->
+
+        <!-- =========================================
+             2. HERO SECTION
+             ========================================= -->
         <section class="hero" id="home">
             <div class="hero-content">
                 <p class="hero-tag">YOUR TECHNOLOGY PARTNER</p>
-
                 <h1>
-                    Technology That Works
-                    <br>
+                    Technology That Works<br>
                     for <span>Your Business.</span>
                 </h1>
-
                 <p class="hero-description">
                     Your trusted partner for IT services, software,
                     security systems and smart automation solutions.
                 </p>
-
                 <div class="hero-buttons">
-                    <a href="#services" class="btn-primary">
-                        Explore Our Services →
-                    </a>
-
-                    <a href="#contact" class="btn-secondary">
-                        Contact Us
-                    </a>
+                    <a href="#services" class="btn-primary">Explore Our Services →</a>
+                    <a href="#contact" class="btn-secondary">Contact Us</a>
                 </div>
             </div>
         </section>
 
-        <!-- Services Section -->
+        <!-- =========================================
+             3. SERVICES SECTION
+             ========================================= -->
         <section class="services" id="services">
-
             <div class="section-heading">
                 <p class="section-tag">WHAT WE DO</p>
                 <h2>Our Services</h2>
@@ -74,12 +73,11 @@
 
             <div class="services-container">
 
-                <!-- Service 1 -->
+                <!-- Card 1: IT Solutions -->
                 <div class="service-card">
                     <div class="service-image">
                         <img src="images/IT-service.png" alt="Laptop and computer IT support" loading="lazy">
                     </div>
-
                     <div class="service-content">
                         <div class="service-icon">⚙️</div>
                         <h3>IT Solutions</h3>
@@ -89,17 +87,15 @@
                             <li>Data recovery</li>
                             <li>AMC for your IT</li>
                         </ul>
-                        <a href="#contact" class="learn-more">Learn More →</a>
+                        <a href="#contact" class="view-more" data-service="it">View More →</a>
                     </div>
                 </div>
 
-
-                <!-- Service 2 -->
+                <!-- Card 2: Software Solutions -->
                 <div class="service-card">
                     <div class="service-image">
                         <img src="images/software.jpg" alt="Business software solutions" loading="lazy">
                     </div>
-
                     <div class="service-content">
                         <div class="service-icon">💻</div>
                         <h3>Software Solutions</h3>
@@ -109,18 +105,15 @@
                             <li>Website designing and domain management</li>
                             <li>Business mail box</li>
                         </ul>
-
-                        <a href="#contact" class="learn-more">Learn More →</a>
+                        <a href="#contact" class="view-more" data-service="software">View More →</a>
                     </div>
                 </div>
 
-
-                <!-- Service 3 -->
+                <!-- Card 3: Security Solutions -->
                 <div class="service-card">
                     <div class="service-image">
                         <img src="images/security.png" alt="CCTV security camera" loading="lazy">
                     </div>
-
                     <div class="service-content">
                         <div class="service-icon">🛡️</div>
                         <h3>Security Solutions</h3>
@@ -128,17 +121,17 @@
                             <li>CCTV</li>
                             <li>Biometric access control with attendance management systems</li>
                         </ul>
-                        <a href="#contact" class="learn-more">Learn More →</a>
+                        <a href="#contact" class="view-more" data-service="security">View More →</a>
                     </div>
                 </div>
-                <!-- Service 4 -->
+
+                <!-- Card 4: Automation Solutions -->
                 <div class="service-card">
                     <div class="service-image">
                         <img src="images/Automation-Solutions.png" alt="Industrial, home and IoT automation solutions"
                             loading="lazy">
                     </div>
-
-                    <div class=" service-content">
+                    <div class="service-content">
                         <div class="service-icon">🚀</div>
                         <h3>Automation Solutions</h3>
                         <ul>
@@ -146,100 +139,74 @@
                             <li>Home Automation</li>
                             <li>IoT Projects</li>
                         </ul>
-                        <a href="#contact" class="learn-more">Learn More →</a>
+                        <a href="#contact" class="view-more" data-service="automation">View More →</a>
                     </div>
                 </div>
+
             </div>
         </section>
 
-        <!-- About Section -->
+        <!-- =========================================
+             4. ABOUT SECTION
+             ========================================= -->
         <section class="about" id="about">
-
             <div class="about-container">
 
                 <!-- Left: Image -->
                 <div class="about-image">
-                    <img src="images/About-Us.png" alt="About VKS infotech" loading="lazy">
+                    <img src="images/About-Us.png" alt="About VKS Infotech" loading="lazy">
                 </div>
 
-                <!-- Middle: About Us -->
+                <!-- Middle: Company Overview -->
                 <div class="about-content">
                     <p class="section-tag">WHO WE ARE</p>
-
                     <h2>About VKS Infotech</h2>
-
                     <p>
                         VKS Infotech provides reliable and efficient technology
                         solutions to businesses and individuals. From IT support
                         and software solutions to security systems, we help our customers simplify
                         their work and improve efficiency.
                     </p>
-
                     <p>
                         Our goal is to deliver practical, dependable and
                         affordable solutions with a focus on customer
                         satisfaction and quality service.
                     </p>
-
-                    <a href="#contact" class="about-button">
-                        Contact Our Team →
-                    </a>
+                    <a href="#contact" class="about-button">Contact Our Team →</a>
                 </div>
-
 
                 <!-- Right: Why Choose Us -->
                 <div class="why-choose">
                     <h2>Why Choose Us?</h2>
-
                     <ul>
-                        <li>
-                            <span class="check-icon">✓</span>
-                            Reliable technical support
-                        </li>
-
-                        <li>
-                            <span class="check-icon">✓</span>
-                            Practical and affordable solutions
-                        </li>
-
-                        <li>
-                            <span class="check-icon">✓</span>
-                            Professional installation and service
-                        </li>
-
-                        <li>
-                            <span class="check-icon">✓</span>
-                            Solutions for businesses and individuals
-                        </li>
-
-                        <li>
-                            <span class="check-icon">✓</span>
-                            Customer-focused service
-                        </li>
+                        <li><span class="check-icon">✓</span> Reliable technical support</li>
+                        <li><span class="check-icon">✓</span> Practical and affordable solutions</li>
+                        <li><span class="check-icon">✓</span> Professional installation and service</li>
+                        <li><span class="check-icon">✓</span> Solutions for businesses and individuals</li>
+                        <li><span class="check-icon">✓</span> Customer-focused service</li>
                     </ul>
                 </div>
 
             </div>
         </section>
 
-        <!-- Contact Section -->
+        <!-- =========================================
+             5. CONTACT SECTION
+             ========================================= -->
         <section class="contact" id="contact">
-
             <div class="contact-container">
 
-                <!-- Contact Heading -->
                 <div class="contact-heading">
                     <p class="section-tag">GET IN TOUCH</p>
                     <h2>Let's Talk About Your Needs</h2>
                     <p>
-                        Looking for reliable IT, software, security solutions?
+                        Looking for reliable IT, software, or security solutions?
                         We are here to help.
                     </p>
                 </div>
 
-                <!-- Contact Details -->
                 <div class="contact-details">
-
+                    <!-- Phone -->
                     <div class="contact-card">
                         <div class="contact-icon">📞</div>
                         <h3>Call Us</h3>
@@ -247,37 +214,36 @@
                         <a href="tel:+919843684175">+91 98436 84175</a>
                     </div>
 
+                    <!-- Email -->
                     <div class="contact-card">
                         <div class="contact-icon">✉️</div>
                         <h3>Email Us</h3>
                         <p>Send us your enquiries</p>
-                        <a href="mailto:info@vksinfotech.in">
-                            info@vksinfotech.in
-                        </a>
+                        <a href="mailto:info@vksinfotech.in">info@vksinfotech.in</a>
                     </div>
 
+                    <!-- Address -->
                     <div class="contact-card">
                         <div class="contact-icon">📍</div>
                         <h3>Our Location</h3>
                         <p>Visit or contact us</p>
-                        <address>A2 Block, Ragamalika Apartment,<br>Sembakkam, Medavakkam,<br>Chennai-600073.<br>
+                        <address>
+                            A2 Block, Ragamalika Apartment,<br>
+                            Sembakkam, Medavakkam,<br>
+                            Chennai-600073.
                         </address>
                         <a href="https://maps.app.goo.gl/uSiqFrweKiWZ96jP7" target="_blank" rel="noopener noreferrer"
                             class="map-link" aria-label="View location on Google Maps">
-
                             <span>📍</span>
                             <span>View on Map</span>
-
                         </a>
                     </div>
-
                 </div>
 
-                <!-- WhatsApp Button -->
+                <!-- WhatsApp Banner -->
                 <div class="contact-whatsapp">
                     <h3>Need quick assistance?</h3>
                     <p>Connect with us directly through WhatsApp.</p>
-
                     <a href="https://wa.me/919843684175" target="_blank" rel="noopener noreferrer"
                         class="whatsapp-button">
                         Chat on WhatsApp →
@@ -286,30 +252,30 @@
 
             </div>
         </section>
-    </main>
-    <!-- Footer -->
-    <footer class="footer">
 
+    </main>
+
+    <!-- =========================================
+         6. FOOTER
+         ========================================= -->
+    <footer class="footer">
         <div class="footer-container">
 
-            <!-- Company Info -->
+            <!-- Brand Info -->
             <div class="footer-about">
-                <a href="#" class="footer-logo">
+                <a href="#home" class="footer-logo">
                     <img src="images/vks-logo.jpeg" alt="VKS Infotech Logo" class="logo-image">
                     <strong>VKS Infotech</strong>
                 </a>
-
                 <p>
                     Your trusted partner for IT services, software,
                     security systems and smart automation solutions.
                 </p>
             </div>
 
-
             <!-- Quick Links -->
             <div class="footer-links">
                 <h3>Quick Links</h3>
-
                 <ul>
                     <li><a href="#home">Home</a></li>
                     <li><a href="#services">Services</a></li>
@@ -318,11 +284,9 @@
                 </ul>
             </div>
 
-
             <!-- Services Links -->
             <div class="footer-links">
                 <h3>Our Services</h3>
-
                 <ul>
                     <li><a href="#services">IT Solutions</a></li>
                     <li><a href="#services">Software Solutions</a></li>
@@ -331,16 +295,17 @@
                 </ul>
             </div>
 
-
-            <!-- Contact -->
+            <!-- Contact Info -->
             <div class="footer-links">
                 <h3>Contact</h3>
-
                 <ul>
                     <li><a href="tel:+919843684175">+91 98436 84175</a></li>
                     <li><a href="mailto:info@vksinfotech.in">info@vksinfotech.in</a></li>
                     <li>
-                        <address>A2 Block, Ragamalika Apartment,<br>Sembakkam, Medavakkam,<br>Chennai-600073.<br>
+                        <address>
+                            A2 Block, Ragamalika Apartment,<br>
+                            Sembakkam, Medavakkam,<br>
+                            Chennai-600073.
                         </address>
                     </li>
                 </ul>
@@ -348,16 +313,57 @@
 
         </div>
 
-
-        <!-- Copyright -->
         <div class="footer-bottom">
             <p>© 2026 VKS Infotech. All rights reserved.</p>
-            <p>IT · Software · Security · Smart Solutions</p>
         </div>
-
     </footer>
 
-    <button id="go-to-top" title="Go to Top">↑</button>
+    <!-- =========================================
+         7. MODAL & FLOATING CONTROLS
+         ========================================= -->
+
+    <!-- Service Detail Modal -->
+    <div id="service-modal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button type="button" class="modal-close" id="close-modal-btn" aria-label="Close modal">✕</button>
+
+            <div class="modal-banner">
+                <img id="modal-image" src="images/IT-service.png" alt="Service preview">
+            </div>
+
+            <div class="modal-header">
+                <div class="modal-icon" id="modal-icon">⚙️</div>
+                <div>
+                    <span class="modal-tag" id="modal-category">IT SOLUTIONS</span>
+                    <h2 class="modal-title" id="modal-title">Service Headline</h2>
+                </div>
+            </div>
+
+            <div class="modal-body">
+                <p class="modal-overview" id="modal-overview"></p>
+
+                <h3 class="modal-subtitle">What We Offer</h3>
+                <ul class="modal-list" id="modal-list"></ul>
+
+                <div class="modal-highlights">
+                    <span>✓ Reliable Technical Support</span>
+                    <span>✓ Practical & Affordable</span>
+                    <span>✓ Chennai & Surrounding Areas</span>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <a href="#contact" id="modal-contact-btn" class="modal-btn-secondary">Contact Us</a>
+                <a href="https://wa.me/919843684175" target="_blank" rel="noopener noreferrer" id="modal-whatsapp-btn"
+                    class="modal-btn-whatsapp">
+                    Enquire on WhatsApp →
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Go to Top Button -->
+    <button type="button" id="go-to-top" title="Go to Top" aria-label="Scroll back to top">↑</button>
 
     <script src="js/script.js"></script>
 </body>
