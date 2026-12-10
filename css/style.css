@@ -16,6 +16,7 @@
   --text-muted: #64748b;
   --whatsapp-green: #20b866;
   --whatsapp-green-dark: #16994f;
+  --card-bg-light: #f9f9f9;
 }
 
 * {
@@ -601,6 +602,96 @@ header {
 }
 
 /* =========================================
+   CLIENTS SECTION
+   ========================================= */
+
+.clients {
+  padding: 75px 5%;
+  background-color: var(--page-bg);
+}
+
+.clients-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.clients-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.client-logo-card {
+  background-color: var(--card-bg-light);
+  border: 1px solid var(--border-light);
+  border-radius: 15px;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(15, 40, 80, 0.05);
+  transition: 0.3s ease;
+}
+
+.client-logo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(15, 40, 80, 0.12);
+  border-color: #cbe2fc;
+}
+
+.client-logo-card img {
+  max-width: 150px;
+  max-height: 65px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: 0.3s ease;
+}
+
+.client-logo-card:hover img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+.client-work {
+  font-size: 12px;
+  font-weight: bold;
+  color: var(--primary-blue);
+  background-color: var(--tint-blue);
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+@media (max-width: 950px) {
+  .clients-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .clients {
+    padding: 50px 20px;
+  }
+
+  .clients-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .client-logo-card {
+    padding: 18px 12px;
+  }
+
+  .client-logo-card img {
+    max-width: 115px;
+    max-height: 48px;
+  }
+}
+
+/* =========================================
    6. CONTACT SECTION
    ========================================= */
 
@@ -782,10 +873,10 @@ header {
 }
 
 .footer-container {
-  max-width: 1250px;
+  max-width: 1150px;
   margin: auto;
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
   gap: 40px;
   padding-bottom: 45px;
 }
@@ -841,14 +932,13 @@ header {
 }
 
 .footer-bottom {
-  max-width: 1250px;
+  max-width: 1150px;
   margin: auto;
   border-top: 1px solid #1d385d;
   padding: 22px 0;
   display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
 }
 
 .footer-bottom p {
@@ -864,17 +954,42 @@ header {
 
 @media (max-width: 600px) {
   .footer {
-    padding: 45px 20px 0;
+    padding: 40px 20px 0;
   }
 
   .footer-container {
-    grid-template-columns: 1fr;
-    gap: 30px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 16px;
+    padding-bottom: 30px;
+  }
+
+  /* Brand Info spans full width at the top */
+  .footer-about {
+    grid-column: 1 / -1;
+  }
+
+  .footer-about p {
+    max-width: 100%;
+  }
+
+  /* Contact spans full width at the bottom so long emails/addresses don't wrap awkwardly */
+  .footer-links:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer-links h3 {
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
+
+  .footer-links li {
+    margin-bottom: 10px;
   }
 
   .footer-bottom {
     flex-direction: column;
     text-align: center;
+    padding: 18px 0;
   }
 }
 
